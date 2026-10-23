@@ -1,0 +1,32 @@
+{
+ "name": "Dek Noi",
+ "slug": "DekNoi",
+ "native": "ເດັກນ້ອຍ",
+ "version": "0.100",
+ "cat": "handwritten",
+ "title": "Kids' crayon",
+ "insp": "children's books, Itim",
+ "bases": {
+  "lao": "lao",
+  "thai": "thai",
+  "khmer": "khmer",
+  "latin": "latin"
+ },
+ "recipe": [
+  {
+   "op": "wobble",
+   "amp": 13,
+   "wave": 190
+  },
+  {
+   "op": "nib",
+   "shape": "round",
+   "w": 66
+  },
+  {
+   "op": "rough",
+   "amp": 8,
+   "step": 7
+  }
+ ]
+}
