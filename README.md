@@ -1,6 +1,6 @@
 # Dek Noi ເດັກນ້ອຍ
 
-**A free handwritten display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free handwritten display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/DekNoi/) · [Download](https://github.com/rcampbellbassac/DekNoi/releases/latest/download/DekNoi.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບລາຍມືຂຽນຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Dek Noi (ເດັກນ້ອຍ) ໝາຍເຖິງເດັກນ້ອຍ ຄືກັບຕົວໜັງສືສີທຽນສຳລັບສື່ການຮຽນຂອງເດັກ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງສີທຽນບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກປຶ້ມນິທານເດັກນ້ອຍ ແລະ Itim.
+ຊື່ Dek Noi (ເດັກນ້ອຍ) ໝາຍເຖິງເດັກນ້ອຍ ຄືກັບຕົວໜັງສືສີທຽນສຳລັບສື່ການຮຽນຂອງເດັກ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງສີທຽນເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກປຶ້ມນິທານເດັກນ້ອຍ ແລະ Itim.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
